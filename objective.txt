@@ -1,0 +1,23 @@
+1. Analyze the growth of Electric Vehicles (EVs)
+   To study how EV adoption has increased over different model years and identify recent trends.
+
+2. Understand EV distribution by location
+   To examine which counties and cities have the highest number of electric vehicles and identify regional patterns.
+
+3. Compare types of electric vehicles
+   To analyze the proportion of Battery Electric Vehicles (BEV) vs Plug-in Hybrid Electric Vehicles (PHEV).
+
+4. Evaluate vehicle performance factors
+   To assess electric range variations across different makes and models.
+
+5. Identify popular EV manufacturers and models
+   To determine which brands dominate the EV market in the dataset.
+
+6. Study policy eligibility impact
+   To analyze Clean Alternative Fuel Vehicle (CAFV) eligibility and how it relates to vehicle range and type.
+
+7. Examine utility service coverage
+   To explore which electric utilities serve the most EV owners.
+
+8. Provide insights for future EV planning
+   To generate data-driven insights useful for policymakers, businesses, and infrastructure planning.
